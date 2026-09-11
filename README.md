@@ -1,4 +1,3 @@
-
 <div align="center">
 
 **🇧🇷 [Português](#português) · 🇺🇸 [English](#english)**
@@ -24,6 +23,8 @@
 
 Sou **Gabriel Silva Magalhães**, estudante de **Ciência da Computação** e desenvolvedor apaixonado por tecnologia desde 2023. Construo soluções full stack com foco em **processos financeiros**, **gerenciamento de filas**, **interfaces responsivas** e **testes automatizados** — transformando regras de negócio complexas em sistemas confiáveis, performáticos e fáceis de usar.
 
+Busco evoluir continuamente como profissional, entregando projetos com código limpo, arquitetura sólida e atenção à qualidade em cada etapa do desenvolvimento.
+
 ---
 
 ## 🛠️ Stack & Ferramentas
@@ -42,11 +43,15 @@ Sou **Gabriel Silva Magalhães**, estudante de **Ciência da Computação** e de
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 
 **Dados & Analytics**
 <br/>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
@@ -137,6 +142,8 @@ Estou aberto a colaborações, oportunidades e trocas de conhecimento na área d
 
 I'm **Gabriel Silva Magalhães**, a **Computer Science** student and developer passionate about technology since 2023. I build full stack solutions focused on **financial workflows**, **queue management**, **responsive interfaces**, and **automated testing** — turning complex business rules into reliable, performant, and user-friendly systems.
 
+I'm constantly growing as a professional, delivering projects with clean code, solid architecture, and quality at every stage of development.
+
 ---
 
 ## 🛠️ Stack & Tools
@@ -155,11 +162,15 @@ I'm **Gabriel Silva Magalhães**, a **Computer Science** student and developer p
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 
 **Data & Analytics**
 <br/>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
@@ -248,10 +259,7 @@ I'm open to collaborations, opportunities, and knowledge sharing in the tech fie
 
 <div align="center">
 
-
 <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=Gabrielsilvamagalhaes&theme=tokyonight&hide_border=true&background=0D1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak"/>
-
-
 
 <br/>
 
