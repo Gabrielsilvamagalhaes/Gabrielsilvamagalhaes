@@ -3,7 +3,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Gabriel+Silva+Magalh%C3%A3es;Full+Stack+Developer;Computer+Science+Student" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Gabriel+Silva+Magalh%C3%A3es;Full+Stack+Developer;Computer+Science" alt="Typing SVG" />
 
 <br/>
 
@@ -17,7 +17,7 @@
 
 ## 👋 About Me
 
-I'm **Gabriel Silva Magalhães**, a **Computer Science** student and developer passionate about technology since 2023. I build full stack solutions focused on **financial workflows**, **queue management**, **responsive interfaces**, and **automated testing**, turning complex business rules into reliable, performant, and user-friendly systems.
+I'm **Gabriel Silva Magalhães**, a **Computer Science** and developer about technology since 2023. I build full stack solutions focused on **financial workflows**, **queue management**, **responsive interfaces**, and **automated testing**, turning complex business rules into reliable, performant, and user-friendly systems.
 
 I'm constantly growing as a professional, delivering projects with clean code, solid architecture, and quality at every stage of development.
 
